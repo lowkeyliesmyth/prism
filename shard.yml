@@ -1,0 +1,13 @@
+name: prism
+version: 0.1.0
+
+authors:
+  - lowkey <lowkey@kaffeinlabs.com>
+
+targets:
+  prism:
+    main: src/prism.cr
+
+crystal: '>= 1.18.2'
+
+license: MIT
